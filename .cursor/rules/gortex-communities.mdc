@@ -1,0 +1,32 @@
+---
+description: Gortex code intelligence — prefer graph tools over file reads
+alwaysApply: true
+---
+
+<!-- gortex:communities:start -->
+## Community Skills
+
+| Area | Description | Explore |
+|------|-------------|---------|
+| 10 Dirs | 67 symbols | `analyze(operation:"communities", id:"community-14")` |
+| Components Ui 7 Dirs | 57 symbols | `analyze(operation:"communities", id:"community-36")` |
+| Routes Questions 8 Dirs | 53 symbols | `analyze(operation:"communities", id:"community-43")` |
+| Shared Ui 2 Dirs | 53 symbols | `analyze(operation:"communities", id:"community-40")` |
+| Eventtype | 43 symbols | `analyze(operation:"communities", id:"community-144")` |
+| 1 Dirs Element | 38 symbols | `analyze(operation:"communities", id:"community-102")` |
+| Serviceworkerglobalscope | 34 symbols | `analyze(operation:"communities", id:"community-134")` |
+| Components Ui 2 Dirs | 30 symbols | `analyze(operation:"communities", id:"community-38")` |
+| Domexception | 29 symbols | `analyze(operation:"communities", id:"community-98")` |
+| Result | 22 symbols | `analyze(operation:"communities", id:"community-140")` |
+| Fetcher | 22 symbols | `analyze(operation:"communities", id:"community-108")` |
+| Chatcompletionscommonoptions | 21 symbols | `analyze(operation:"communities", id:"community-110")` |
+| Traceitem | 21 symbols | `analyze(operation:"communities", id:"community-135")` |
+| Event | 20 symbols | `analyze(operation:"communities", id:"community-104")` |
+| Responsesoutput | 20 symbols | `analyze(operation:"communities", id:"community-132")` |
+| Workflowsleepduration | 19 symbols | `analyze(operation:"communities", id:"community-157")` |
+| Env | 18 symbols | `analyze(operation:"communities", id:"community-106")` |
+| Browserruncommonoptions | 18 symbols | `analyze(operation:"communities", id:"community-86")` |
+| Responseinputitem | 18 symbols | `analyze(operation:"communities", id:"community-131")` |
+| Question Ui 2 Dirs | 17 symbols | `analyze(operation:"communities", id:"community-13")` |
+
+<!-- gortex:communities:end -->
